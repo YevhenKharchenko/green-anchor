@@ -36,6 +36,24 @@
   dimensions.
 - Preserve the existing SCSS architecture.
 
+## Design references
+
+- The root `design-reference/` directory contains local Figma design exports.
+- This directory is intentionally gitignored.
+- Explicitly inspect it before implementation, including files excluded by
+  .gitignore.
+- Use these references to supplement Figma MCP, especially when MCP limits are
+  reached.
+- Never modify, delete or commit design reference files.
+- Report missing or unreadable references.
+
+## Handling uncertainty
+
+- Do not invent unavailable design properties or content.
+- Report conflicts between instructions, Figma and local files.
+- Continue with unaffected sections when information is missing.
+- Explicitly report approximations and unverified requirements.
+
 ## Images and icons
 
 - All required images are already provided in the `img` directory, organized
@@ -74,11 +92,16 @@
 
 ## Legal pages
 
-- Keep all existing privacy policy and terms and conditions text completely
-  unchanged, including game names, company details, dates and contact
-  information.
-- Adapt the styling of both legal pages to match the new design.
-- Preserve their existing routes and filenames.
+- Treat Figma as the authoritative source for legal content when the legal page
+  designs are provided.
+- Reproduce the approved legal text verbatim, including headings, paragraphs,
+  lists and punctuation.
+- Preserve existing legal text only when explicitly requested or when it matches
+  the approved source.
+- Never invent, paraphrase or independently rewrite legal text.
+- Report missing, unreadable or conflicting legal content.
+- Adapt HTML structure and SCSS to match the Figma design.
+- Preserve existing legal routes and filenames.
 
 ## Efficiency
 
@@ -99,3 +122,9 @@
 - Do not install or configure Playwright or create automated browser tests.
 - Report unresolved issues and missing assets.
 - Do not commit or push without explicit permission.
+- Check all HTML pages for obsolete game names, domains, email addresses and
+  other template-specific content.
+- Verify legal text against the approved source.
+- Report all unresolved discrepancies in the final summary, even if they were
+  previously reported during analysis.
+- Distinguish verified results from assumptions.
