@@ -1,0 +1,71 @@
+.community {
+  overflow: clip;
+
+  .section-subtitle + p {
+    margin-right: -7px;
+  }
+}
+
+.community-stats.swiper {
+  overflow: visible;
+  margin-block: 32px 52px;
+  text-align: center;
+  color: $_accent_color;
+
+  .swiper-slide {
+    width: 256px;
+    height: auto;
+  }
+}
+
+.stat-value {
+  display: block;
+  font-size: 24px;
+  line-height: 1.3;
+  color: $_gold_color;
+  margin-bottom: 8px;
+
+  @include media(desktop) {
+    font-size: 28px;
+  }
+}
+
+.testimonials {
+  margin-top: 24px;
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .card + .card {
+    min-height: 216px;
+  }
+
+  blockquote {
+    margin: 0;
+  }
+
+  @include media(desktop) {
+    margin-top: 32px;
+  }
+}
+
+.testimonial-author {
+  text-align: right;
+  color: $_accent_color;
+
+  span {
+    display: block;
+    margin-top: 4px;
+    font-weight: 400;
+    font-size: 11px;
+    color: $_main_color;
+
+    @include media(desktop) {
+      font-size: 12px;
+    }
+  }
+}

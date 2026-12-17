@@ -1,0 +1,39 @@
+.hero {
+  min-height: 812px;
+  padding-top: 130px;
+  background: url('../img/hero/hero-bg-mob.jpg') center / cover no-repeat;
+
+  @media (min-aspect-ratio: 1/1) and (min-width: 720px), (min-width: 900px) {
+    background-image: url('../img/hero/hero-bg-desk.jpg');
+  }
+
+  @include media(desktop) {
+    min-height: 674px;
+    padding-top: 150px;
+  }
+}
+
+.hero-title {
+  min-height: 168px;
+  max-width: 343px;
+  font-family: $_heading_font;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 1.2;
+  text-shadow: 0 0 24px #00000040;
+
+  @include media(desktop) {
+    min-height: 202px;
+    max-width: none;
+    font-size: 72px;
+  }
+}
+
+.hero-description {
+  max-width: 343px;
+
+  @include media(desktop) {
+    max-width: 544px;
+    margin-top: 16px;
+  }
+}

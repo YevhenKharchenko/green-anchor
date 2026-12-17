@@ -1,0 +1,51 @@
+.header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 10;
+  background: $_panel_color;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--header-height);
+  padding-top: 4px;
+
+  @include media(desktop) {
+    padding-top: 0;
+  }
+}
+
+.nav-list {
+  display: none;
+
+  @include media(desktop) {
+    display: flex;
+    justify-content: space-between;
+    width: 544px;
+  }
+}
+
+.nav-list-link:hover,
+.context-list-link:hover {
+  color: $_accent_color;
+}
+
+.nav-btn {
+  padding: 10px;
+  stroke: currentColor;
+
+  @include media(desktop) {
+    display: none;
+  }
+
+  svg {
+    display: block;
+  }
+
+  &[aria-expanded='false'] .close-icon,
+  &[aria-expanded='true'] .menu-icon {
+    display: none;
+  }
+}

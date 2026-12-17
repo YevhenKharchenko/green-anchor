@@ -1,0 +1,50 @@
+.policy-section {
+  padding-block: 120px 40px;
+  overflow-wrap: anywhere;
+
+  h1 {
+    font-family: $_heading_font;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 43px;
+    margin-bottom: 20px;
+  }
+
+  h2 {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 31px;
+    margin-block: 24px;
+  }
+
+  ul {
+    padding-left: 1.5em;
+    list-style: disc;
+  }
+
+  ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a:hover,
+  a:focus-visible {
+    text-decoration: underline;
+  }
+
+  @include media(desktop) {
+    padding-block: 140px 80px;
+
+    h1 {
+      font-size: 48px;
+      line-height: 58px;
+    }
+
+    h2 {
+      font-size: 28px;
+      line-height: 36px;
+      margin-block: 36px 27px;
+    }
+  }
+}

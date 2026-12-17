@@ -1,0 +1,24 @@
+.footer {
+  padding: 40px 0 16px;
+  background: $_panel_color;
+  color: $_accent_color;
+  text-align: center;
+}
+
+.footer-list {
+  display: grid;
+  gap: 16px;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom-text {
+  margin-top: 40px;
+  font-size: 11px;
+
+  @include media(desktop) {
+    font-size: 12px;
+  }
+}
